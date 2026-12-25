@@ -3,7 +3,7 @@
 A simple, elegant desktop to-do list application built with Python and [CustomTkinter](https://github.com/TomSchimansky/CustomTkinter). Add tasks, remove the most recent one, or clear your whole list - all through a clean, dark-themed GUI.
 
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
-![License](https://img.shields.io/badge/license-unspecified-lightgrey)
+![License](https://img.shields.io/badge/license-MIT-green)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
 
 ## Features
@@ -90,4 +90,5 @@ Issues and pull requests are welcome. Please open an issue first to discuss any 
 
 ## License
 
-No license has been specified for this project yet. See `PROJECT_REVIEW.md` for why adding one is recommended before publishing publicly.
+Released under the [MIT License](LICENSE). Copyright (c) 2026 Oleh Datsyk.
+
